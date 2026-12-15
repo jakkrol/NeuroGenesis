@@ -19,6 +19,16 @@ class BaseTrainer:
 
         self.additional_dims = self.world.calc_additional_dims()
 
+
+    def on_organism_died(self, organism):
+        pass
+
+    def on_organism_ate(self, organism, cell, energy):
+        pass
+
+    def on_all_organisms_dead(self):
+        pass
+
     def start(self):
         self.world.reset()
         for _ in range(self.population_size):

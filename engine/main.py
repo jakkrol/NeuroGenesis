@@ -30,6 +30,8 @@ if __name__ == "__main__":
     #     world.spawn_organism(MLP())
 
 
-    trainer = EvolutionTrainer(world, MLP, population_size=NUM_ORGANISMS)
+    # trainer = EvolutionTrainer(world, MLP, population_size=NUM_ORGANISMS)
+    # trainer.start()
+    trainer = BaseTrainer(world, RandomBrain, population_size=NUM_ORGANISMS)
     trainer.start()
     SimWindow(trainer).run()
