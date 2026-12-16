@@ -19,6 +19,8 @@ class World(EventEmitter):
         self.passable: Set[int] = {EMPTY}
         self.world_grid = self._empty_grid()
 
+        self.canal_map: List[str] = []
+
 
     # ------------- prep inputs ----------------
     def calc_additional_dims(self) -> int:
@@ -36,6 +38,10 @@ class World(EventEmitter):
         # może potem wrzucić to do reset
         self.rules.sort(key=lambda rule: rule.priority, reverse=True)
 
+    # -------------- calculating map for input canals ------------
+    def _calc_canal_map(self) -> None:
+        #to create asap :)
+        pass
 
     def remove_rule(self, rule: WorldRule) -> None:
         if self.get_rule(rule.name) is not None:
