@@ -15,8 +15,21 @@
         <vm:MainViewModel />
     </Design.DataContext>
 
-    <TextBox Text="{Binding Greeting}"
-             HorizontalAlignment="Center"
-             VerticalAlignment="Center" />
+    <StackPanel>
+        <StackPanel HorizontalAlignment="Center"
+					    VerticalAlignment="Center"
+					    Spacing="10">
+
+		    <Button Content="Start symulacji"
+                    Command="{Binding NextStepCommand}"
+                    HorizontalAlignment="Center" />
+	    </StackPanel>
+
+        <Border BorderBrush="Gray" BorderThickness="1">
+            <Image Source="{Binding WorldMap}" RenderOptions.BitmapInterpolationMode="None" Stretch="Uniform"></Image>
+        </Border>
+    </StackPanel>
+	
+	
 
 </Window>

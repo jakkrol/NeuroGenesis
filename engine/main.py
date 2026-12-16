@@ -12,6 +12,8 @@ from core.brains.mlp import MLP
 from core.trainers.base import BaseTrainer
 from core.trainers.evolution_trainer import EvolutionTrainer
 
+from server import SimServer
+
 NUM_ORGANISMS = 60
 
 if __name__ == "__main__":
@@ -34,4 +36,5 @@ if __name__ == "__main__":
     # trainer.start()
     trainer = BaseTrainer(world, RandomBrain, population_size=NUM_ORGANISMS)
     trainer.start()
-    SimWindow(trainer).run()
+    #SimWindow(trainer).run()
+    SimServer(trainer).run()
