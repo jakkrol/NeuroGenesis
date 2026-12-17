@@ -42,6 +42,8 @@ class World(EventEmitter):
     # -------------- calculating map for input canals ------------
     def _calc_canal_map(self, rule: WorldRule) -> None:
         #to create asap :)
+        if rule.additional_inputs > 0:
+            pass
         pass
 
     def remove_rule(self, rule: WorldRule) -> None:
