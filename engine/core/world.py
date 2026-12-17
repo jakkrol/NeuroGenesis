@@ -37,9 +37,10 @@ class World(EventEmitter):
         rule.on_attach(self)
         # może potem wrzucić to do reset
         self.rules.sort(key=lambda rule: rule.priority, reverse=True)
+        self._calc_canal_map(rule) #Mapping canals
 
     # -------------- calculating map for input canals ------------
-    def _calc_canal_map(self) -> None:
+    def _calc_canal_map(self, rule: WorldRule) -> None:
         #to create asap :)
         pass
 
